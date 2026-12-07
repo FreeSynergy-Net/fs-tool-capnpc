@@ -69,7 +69,7 @@ on standard error. Both plugin binaries need the feature `cli` (as `capnpc-cli`)
 
 ## Part of FreeSynergy
 
-Capnpc keeps the contract repo buildable on any machine with Rust. FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>. Start with the [manifesto](https://freesynergy.github.io/fs-documentation/manifesto/) if you want to know why we do this.
+Capnpc keeps the contract repo buildable on any machine with Rust. FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy-Net/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>. Start with the [manifesto](https://freesynergy.github.io/fs-documentation/manifesto/) if you want to know why we do this.
 
 
 ## For developers
@@ -78,7 +78,7 @@ Capnpc keeps the contract repo buildable on any machine with Rust. FreeSynergy i
 - The compiler pipeline is a chain of traits (`SourceLoader`, `Frontend`, `ErrorReporter`, `Emitter`); `CompileCommand` composes them.
 - Library use: `CompileCommand::new().file("schema/hello.capnp").run_bytes()?` gives the request for `capnpc::codegen`.
 - Build and test: `cargo build` and `cargo test`. The tests use the official compiler (as WASM, `capnpc-embedded`) as an oracle.
-- Design and the pattern map: [DESIGN.md](DESIGN.md). The status of each oracle schema is in [PLAN.md](https://github.com/FreeSynergy/fs-capnpc/blob/main/PLAN.md) (on GitHub, not in the package). Credits in `NOTICE`.
+- Design and the pattern map: [DESIGN.md](DESIGN.md). The status of each oracle schema is in [PLAN.md](https://github.com/FreeSynergy-Net/fs-tool-capnpc/blob/main/PLAN.md) (on GitHub, not in the package). Credits in `NOTICE`.
 - Licence: MIT OR Apache-2.0.
 - AI collaboration: AI (Claude, Anthropic) took part in design and code. Review by humans and further checks (tests against the official compiler, CI gates).
 
